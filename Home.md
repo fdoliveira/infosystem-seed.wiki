@@ -1,4 +1,4 @@
-Welcome to the infosystem-seed wiki!
+# Welcome to the infosystem-seed wiki!
 
 1. **Create the project folder**
 
